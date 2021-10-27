@@ -1,8 +1,10 @@
 # Pug HTML loader for webpack
 
+This is a fork of original pug-html-loader repo, just update dependencies and support webpack5.
+
 ## Installation
 
-`npm install pug-html-loader`
+`npm install @electerm/pug-html-loader`
 
 ## Usage
 
@@ -22,7 +24,7 @@ module.exports = {
     // your modules...
     loaders: [{
       include: /\.pug/,
-      loader: ['raw-loader', 'pug-html-loader'],
+      loader: ['raw-loader', '@electerm/pug-html-loader'],
       options: {
         // options to pass to the compiler same as: https://pugjs.org/api/reference.html
         data: {} // set of data to pass to the pug render.
@@ -43,7 +45,7 @@ module.exports = {
     // your modules...
     rules: [{
       test: /\.pug/,
-      loaders: ['html-loader', 'pug-html-loader'],
+      loaders: ['html-loader', '@electerm/pug-html-loader'],
       options: {
         // options to pass to the compiler same as: https://pugjs.org/api/reference.html
         data: {} // set of data to pass to the pug render.
