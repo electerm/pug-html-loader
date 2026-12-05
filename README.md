@@ -2,6 +2,8 @@
 
 This is a fork of original pug-html-loader repo, just update dependencies and support webpack5.
 
+[Electerm documentation](https://docs.electerm.org)
+
 ## Installation
 
 `npm install @electerm/pug-html-loader`
